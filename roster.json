@@ -1,14 +1,14 @@
 {
   "source": "vdb.vtbs.moe",
-  "vdb_timestamp": 1795869264,
+  "vdb_timestamp": 1796646997,
   "groups": {
     "VR": "VirtuaReal",
     "PSP": "P-SP / PSPlive"
   },
   "count": {
     "total": 151,
-    "VR": 115,
-    "PSP": 36
+    "VR": 116,
+    "PSP": 35
   },
   "members": [
     {
@@ -150,13 +150,6 @@
       "bucket": "PSP",
       "group_name": "P-SP",
       "uuid": "8d93a653-9ea7-5a1f-a65a-f11298ce02ea"
-    },
-    {
-      "uid": 1687766935,
-      "name": "海月薰kaoru",
-      "bucket": "PSP",
-      "group_name": "P-SP",
-      "uuid": "41941530-99d2-5c7f-944b-b6d76fbf534b"
     },
     {
       "uid": 6292535,
@@ -388,6 +381,13 @@
       "bucket": "VR",
       "group_name": "VirtuaReal",
       "uuid": "92a6d57d-e90f-5a02-9fb8-139c754f822a"
+    },
+    {
+      "uid": 3546746976209253,
+      "name": "友伽利刹那",
+      "bucket": "VR",
+      "group_name": "VirtuaReal",
+      "uuid": "83dfc0f8-7c79-5b66-8130-13cddab77ee3"
     },
     {
       "uid": 690608712,
